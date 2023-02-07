@@ -1,0 +1,15 @@
+We have received feedback indicating time out issues (in some cases) with the automatic installation using the conda profile. As such, it may be a feasible alternative to install the dependencies one by one from `conda` as follows.
+
+**Create and activate conda environment for quasiflow**
+
+`conda create -n quasiflow`
+`conda activate quasiflow`
+
+**Install the dependencies in the above mentioned conda environment**
+
+* `conda install fastqc -c bioconda`
+* `conda install multiqc -c bioconda`
+* `conda install trim-galore -c bioconda`
+* `conda install quasitools -c bioconda` this may take some time but once it is installed, should be good to go.
+
+* Then use `pip` to install Sierralocal, `pip install sierralocal`.
