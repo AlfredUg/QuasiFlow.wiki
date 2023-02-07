@@ -2,8 +2,8 @@ We have received feedback indicating time out issues (in some cases) with the au
 
 **Create and activate conda environment for quasiflow**
 
-`conda create -n quasiflow`
-`conda activate quasiflow`
+* `conda create -n quasiflow`
+* `conda activate quasiflow`
 
 **Install the dependencies in the above mentioned conda environment**
 
