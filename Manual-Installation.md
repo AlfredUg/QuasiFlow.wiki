@@ -1,4 +1,4 @@
-We have received feedback indicating time out issues (in some cases) with the automatic installation using the `conda` profile. A quick alternative around this to install the dependencies one by one from `conda` and `pip` as follows.
+We have received feedback indicating time out issues (in some cases) with the automatic installation using the `conda` profile. A quick alternative around this is to install the dependencies one by one from `conda` and `pip` as follows.
 
 **Create and activate conda environment for quasiflow**
 
